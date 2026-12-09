@@ -5,8 +5,7 @@ import { validuser } from "../data/userdata"
 
 type fixture ={
     customLogin : login
-    customcart : carting
-   
+    customcart : carting   
 }
 
 export const customlogintest = base.extend<fixture>({customLogin:async({page},use)=>{
