@@ -14,10 +14,7 @@ export const customlogintest = base.extend<fixture>({customLogin:async({page},us
 
 }})
 
-export const customcarttest = base.extend<fixture>({customcart:async({page},use2)=>{
-    const loginobj = new login(page)
-    await loginobj.open()
-    await loginobj.login(validuser.username, validuser.password)
+export const customcarttest = base.extend<fixture>({customcart:async({page},use2)=>{   
     const customizedCart = new carting(page)
     await use2(customizedCart)
 
@@ -25,5 +22,14 @@ export const customcarttest = base.extend<fixture>({customcart:async({page},use2
 
  export{expect}
 
+// type fixture={
+//     customlogin : login
+//     customcarting : carting
+// }
 
+// export const customlogintest = base.extend<fixture>({customlogin:async({page},use)=>{const logins = new login(page); await use(logins)}}) 
+
+// export const customcarttest = base.extend<fixture>({customcarting:async({page},use)=>{ const carts= new carting(page); await use(carts)}})
+
+// export{expect}
 
